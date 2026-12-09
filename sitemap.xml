@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="vi-VN" href="https://vendingmachinelocker.adela.com.vn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vendingmachinelocker.adela.com.vn/" />
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/adela-mini-vending-main.webp</image:loc>
+      <image:title>Tủ bán hàng tự động ADELA Mini Vending tích hợp màn hình và QR Pay</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/adela-mini-vending-expansion.webp</image:loc>
+      <image:title>Tủ mở rộng ADELA Mini Vending 32 ngăn độc lập</image:title>
+    </image:image>
+  </url>
+</urlset>

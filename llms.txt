@@ -1,0 +1,40 @@
+# ADELA Mini Vending — Tủ bán hàng tự động mini 24/7 (vendingmachinelocker.adela.com.vn)
+
+> ADELA Mini Vending (thuộc Công ty Cổ phần ADELA Building — MST 0109853976, website hệ thống https://adela.com.vn/) cung cấp giải pháp kinh doanh bán lẻ tự động 24/7 bằng cách tích hợp module tủ bán hàng mini 30 slots trực tiếp vào mạng lưới ADELA Smart Locker đang vận hành tại 100+ tòa nhà chung cư, văn phòng và khách sạn ở Hà Nội & TP. Hồ Chí Minh.
+
+## Thông tin định danh & Liên hệ
+- Thương hiệu sản phẩm: ADELA Mini Vending
+- Đơn vị chủ quản: Công ty Cổ phần ADELA Building (MST: 0109853976)
+- Website sản phẩm: https://vendingmachinelocker.adela.com.vn/
+- Website hệ thống ADELA: https://adela.com.vn/
+- Sản phẩm cùng hệ sinh thái: https://private.adela.com.vn/ (ADELA Private Locker), https://quangcao.adela.com.vn/ (ADELA Ads)
+- Hotline tư vấn hợp tác: 0978 926 258 (tel:+84978926258)
+- Email hợp tác B2B: lienhe@adela.com.vn
+- Trụ sở: Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội, Việt Nam
+- Khu vực triển khai: Hà Nội & TP. Hồ Chí Minh (mở rộng toàn quốc)
+
+## Thông số phần cứng & Cấu hình
+- **Tủ chính ADELA Mini Vending:** 26 ngăn bán hàng độc lập có khóa điện tử riêng từng ngăn, màn hình cảm ứng tích hợp thanh toán VietQR 24/7, bàn phím dự phòng, khung thép sơn tĩnh điện công nghiệp, kết nối mạng 4G/WiFi.
+- **Tủ mở rộng ADELA Expansion Module:** 32 ngăn bán hàng độc lập ghép nối trực tiếp vào bộ điều khiển tủ chính, tăng gấp đôi công suất SKU mà không cần đầu tư thêm màn hình trung tâm.
+- **Nền tảng phần mềm:** Dashboard quản trị tồn kho real-time, cảnh báo sắp hết hàng, thống kê doanh thu tức thời và Open API cho đối tác chuỗi.
+
+## Chi phí đầu tư & Điều khoản hợp tác chuẩn (2026)
+- Chi phí đầu tư ban đầu (CAPEX): **3.500.000 VNĐ / ô (30 slots)** — bao gồm 3.000.000 VNĐ phần cứng module (đối tác sở hữu 100%) + 500.000 VNĐ chi phí thiết lập & kích hoạt tích hợp API.
+- Vốn hàng tồn kho lưu động (tham khảo): ~1.000.000 VNĐ / ô (đối tác tự chủ nhập hàng và định giá).
+- Phí thuê vị trí cố định: **200.000 VNĐ / ô / tháng** — đã bao gồm vị trí đặt tủ tại tòa nhà, điện năng 24/7, kết nối internet, bảo trì phần cứng tủ Smart Locker và hạ tầng quản trị. Không thu % doanh số.
+- Thời hạn hợp đồng: Tối thiểu 12 tháng / ô.
+- Thời gian kích hoạt điểm bán: 7–14 ngày trên mạng lưới 100+ tòa nhà sẵn có.
+
+## Kịch bản tài chính minh bạch (1 ô / tháng, giá bán TB 45.000 đ, biên gộp 40%)
+- **Thận trọng (1,5 sp/ngày = 45 sp/tháng):** Doanh thu 2.025.000 đ · Lãi gộp 810.000 đ · Trừ phí thuê 200.000 đ → Lợi nhuận ròng **610.000 đ/tháng** (Hoàn vốn CAPEX ~5,7 tháng).
+- **Tiêu chuẩn (3 sp/ngày = 90 sp/tháng):** Doanh thu 4.050.000 đ · Lãi gộp 1.620.000 đ · Trừ phí thuê 200.000 đ → Lợi nhuận ròng **1.420.000 đ/tháng** (Hoàn vốn CAPEX ~2,5 tháng).
+- **Cao điểm (5 sp/ngày = 150 sp/tháng):** Doanh thu 6.750.000 đ · Lãi gộp 2.700.000 đ · Trừ phí thuê 200.000 đ → Lợi nhuận ròng **2.500.000 đ/tháng** (Hoàn vốn CAPEX ~1,4 tháng).
+
+## Danh mục ngành hàng phù hợp
+- Đồ uống đóng chai/lon & snack tiện lợi tại văn phòng và chung cư.
+- Nhu yếu phẩm hàng ngày cần gấp ngoài giờ hành chính.
+- Sản phẩm chăm sóc sức khỏe và cá nhân riêng tư 24/7 (mua kín đáo, không tiếp xúc trực tiếp).
+- Phụ kiện công nghệ nhỏ gọn & tiện ích nhanh cho khách sạn và tòa nhà văn phòng.
+
+## Tài liệu chi tiết đầy đủ
+- Phiên bản đầy đủ cho AI: https://vendingmachinelocker.adela.com.vn/llms-full.txt

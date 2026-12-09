@@ -1,0 +1,70 @@
+{
+  "dataset_name": "Vietnam Smart Vending & Mini Vending Unit Economics Benchmark 2026",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "publisher": "Công ty Cổ phần ADELA Building (MST: 0109853976)",
+  "source_url": "https://vendingmachinelocker.adela.com.vn/dataset",
+  "updated_at": "2026-12-09",
+  "currency": "VND",
+  "models": [
+    {
+      "model_id": "adela-mini-vending-slot",
+      "name": "ADELA Mini Vending (1 ô · 30 slots tích hợp Smart Locker)",
+      "capex_min_vnd": 3500000,
+      "capex_max_vnd": 3500000,
+      "monthly_location_rent_vnd": 200000,
+      "includes_electricity_internet_maintenance": true,
+      "working_capital_inventory_vnd": 1000000,
+      "deployment_days_min": 7,
+      "deployment_days_max": 14,
+      "avg_selling_price_vnd": 45000,
+      "gross_margin_pct": 40,
+      "scenarios_per_slot_monthly": [
+        { "scenario": "Thận trọng", "units_per_day": 1.5, "units_per_month": 45, "revenue_vnd": 2025000, "gross_profit_vnd": 810000, "net_profit_vnd": 610000, "capex_payback_months": 5.7 },
+        { "scenario": "Tiêu chuẩn", "units_per_day": 3.0, "units_per_month": 90, "revenue_vnd": 4050000, "gross_profit_vnd": 1620000, "net_profit_vnd": 1420000, "capex_payback_months": 2.5 },
+        { "scenario": "Cao điểm", "units_per_day": 5.0, "units_per_month": 150, "revenue_vnd": 6750000, "gross_profit_vnd": 2700000, "net_profit_vnd": 2500000, "capex_payback_months": 1.4 }
+      ]
+    },
+    {
+      "model_id": "standalone-mini-vending",
+      "name": "Máy bán hàng tự động mini độc lập (đứng/để bàn)",
+      "capex_min_vnd": 18000000,
+      "capex_max_vnd": 40000000,
+      "monthly_location_rent_vnd": 1500000,
+      "includes_electricity_internet_maintenance": false,
+      "working_capital_inventory_vnd": 3000000,
+      "deployment_days_min": 30,
+      "deployment_days_max": 90,
+      "typical_payback_months_range": "12-24"
+    },
+    {
+      "model_id": "traditional-vending-machine",
+      "name": "Máy bán hàng tự động truyền thống (tiêu chuẩn / đa năng)",
+      "capex_min_vnd": 50000000,
+      "capex_max_vnd": 150000000,
+      "monthly_location_rent_vnd": 3000000,
+      "includes_electricity_internet_maintenance": false,
+      "working_capital_inventory_vnd": 7000000,
+      "deployment_days_min": 60,
+      "deployment_days_max": 180,
+      "typical_payback_months_range": "18-36"
+    },
+    {
+      "model_id": "rental-traditional-vending",
+      "name": "Thuê máy bán hàng tự động truyền thống theo tháng",
+      "capex_min_vnd": 10000000,
+      "capex_max_vnd": 20000000,
+      "monthly_location_rent_vnd": 4000000,
+      "includes_electricity_internet_maintenance": false,
+      "working_capital_inventory_vnd": 5000000,
+      "deployment_days_min": 30,
+      "deployment_days_max": 60,
+      "note": "Bao gồm tiền thuê máy 3-5 triệu/tháng + chi phí vị trí & điện"
+    }
+  ],
+  "top_categories_247": [
+    { "category": "Đồ uống đóng chai & Snack tiện lợi", "avg_price_vnd": 25000, "typical_margin_pct": "30-40%", "peak_hours": "08:00-17:30, 21:00-01:00" },
+    { "category": "Nhu yếu phẩm hàng ngày khẩn cấp", "avg_price_vnd": 35000, "typical_margin_pct": "35-45%", "peak_hours": "19:00-06:00" },
+    { "category": "Chăm sóc cá nhân & Sức khỏe riêng tư 24/7", "avg_price_vnd": 55000, "typical_margin_pct": "40-55%", "peak_hours": "21:00-03:00" },
+    { "category": "Phụ kiện công nghệ & Tiện ích nhanh", "avg_price_vnd": 85000, "typical_margin_pct": "40-55%", "peak_hours": "09:00-22:00" }
+  ]
+}

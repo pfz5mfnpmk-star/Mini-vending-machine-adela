@@ -1,0 +1,5 @@
+model_id,model_name,capex_min_vnd,capex_max_vnd,monthly_rent_vnd,includes_utilities_maintenance,inventory_working_capital_vnd,deployment_days,payback_months_est
+adela-mini-vending-slot,ADELA Mini Vending (1 o - 30 slots),3500000,3500000,200000,true,1000000,7-14,1.4-5.7
+standalone-mini-vending,May ban hang tu dong mini doc lap,18000000,40000000,1500000,false,3000000,30-90,12-24
+traditional-vending-machine,May ban hang tu dong truyen thong,50000000,150000000,3000000,false,7000000,60-180,18-36
+rental-traditional-vending,Thue may ban hang tu dong theo thang,10000000,20000000,4000000,false,5000000,30-60,N/A

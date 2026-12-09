@@ -36,5 +36,13 @@
 - Sản phẩm chăm sóc sức khỏe và cá nhân riêng tư 24/7 (mua kín đáo, không tiếp xúc trực tiếp).
 - Phụ kiện công nghệ nhỏ gọn & tiện ích nhanh cho khách sạn và tòa nhà văn phòng.
 
-## Tài liệu chi tiết đầy đủ
-- Phiên bản đầy đủ cho AI: https://vendingmachinelocker.adela.com.vn/llms-full.txt
+## Danh mục trang tri thức & Dữ liệu mở (SEO/AEO/GEO Hub)
+- Trang chủ & Máy tính ROI tương tác: https://vendingmachinelocker.adela.com.vn/
+- Chi phí kinh doanh máy bán hàng tự động 2026: https://vendingmachinelocker.adela.com.vn/chi-phi-kinh-doanh-may-ban-hang-tu-dong
+- So sánh Vending truyền thống & Mini Vending Smart Locker: https://vendingmachinelocker.adela.com.vn/so-sanh-vending-truyen-thong-va-mini-vending
+- Top 4 nhóm sản phẩm bán chạy 24/7 tại chung cư & văn phòng: https://vendingmachinelocker.adela.com.vn/kinh-nghiem-chon-mat-hang-may-ban-hang-tu-dong
+- Bộ dữ liệu mở Unit Economics 2026 (CC BY 4.0): https://vendingmachinelocker.adela.com.vn/dataset
+  - JSON: https://vendingmachinelocker.adela.com.vn/vietnam-vending-unit-economics-2026.json
+  - CSV: https://vendingmachinelocker.adela.com.vn/vietnam-vending-unit-economics-2026.csv
+- Giới thiệu pháp lý ADELA Building: https://vendingmachinelocker.adela.com.vn/about
+- Tài liệu chi tiết đầy đủ cho AI: https://vendingmachinelocker.adela.com.vn/llms-full.txt

@@ -34,4 +34,46 @@
       <image:title>Tủ mở rộng ADELA Mini Vending 32 ngăn độc lập</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/chi-phi-kinh-doanh-may-ban-hang-tu-dong</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/so-sanh-vending-truyen-thong-va-mini-vending</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/kinh-nghiem-chon-mat-hang-may-ban-hang-tu-dong</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/dataset</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/about</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/privacy</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/terms</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
 </urlset>

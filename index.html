@@ -35,15 +35,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="adela-vending-sanh-chung-cu.webp" fetchpriority="high" />
 
-  <!-- Google Analytics 4 (Thay G-XXXXXXXXXX bằng Measurement ID thực tế của vendingmachinelocker.adela.com.vn khi kích hoạt)
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <!-- Google Analytics 4 (ADELA Mini Vending · Account 210760163 · Property 568463615) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+    gtag('config', 'G-5HMSYRPSJP');
   </script>
-  -->
 
   <script type="application/ld+json">
   {
@@ -1758,6 +1757,9 @@
               })
             });
             if (r.ok) {
+              if (typeof gtag === 'function') {
+                gtag('event', 'generate_lead', { event_category: 'partner_form', city, slots, category });
+              }
               form.style.display = 'none';
               okBox.classList.add('is-visible');
             } else {

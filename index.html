@@ -1401,7 +1401,7 @@
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Mạng lưới 100+ tòa nhà tại Hà Nội &amp; TP.HCM</li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Trọn gói điện 24/7, internet &amp; bảo trì tủ</li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Thanh toán VietQR, Dashboard &amp; Open API</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tùy chọn kết nối màn hình <a href="https://quangcao.adela.com.vn/" target="_blank" rel="noopener" style="color:var(--teal-deep);font-weight:700;">ADELA Ads</a></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tùy chọn kết nối màn hình <a href="https://quangcao.adela.com.vn/" target="_blank" rel="noopener noreferrer" style="color:var(--teal-deep);font-weight:700;">ADELA Ads</a></li>
             </ul>
           </div>
         </div>
@@ -1487,18 +1487,19 @@
           <div class="f-alert" id="formAlert" role="alert"></div>
 
           <form id="partnerForm" novalidate>
+            <input type="text" name="_gotcha" id="fGotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;" />
             <div class="f-grid">
               <div class="fg">
                 <label for="fName">Họ và tên *</label>
-                <input class="f-in" id="fName" name="name" type="text" placeholder="Nguyễn Minh Quân" required autocomplete="name" />
+                <input class="f-in" id="fName" name="name" type="text" maxlength="80" placeholder="Nguyễn Minh Quân" required autocomplete="name" />
               </div>
               <div class="fg">
                 <label for="fPhone">Số điện thoại / Zalo *</label>
-                <input class="f-in" id="fPhone" name="phone" type="tel" placeholder="09xx xxx xxx" required autocomplete="tel" />
+                <input class="f-in" id="fPhone" name="phone" type="tel" maxlength="20" placeholder="09xx xxx xxx" required autocomplete="tel" />
               </div>
               <div class="fg">
                 <label for="fEmail">Email</label>
-                <input class="f-in" id="fEmail" name="email" type="email" placeholder="ten@congty.vn" autocomplete="email" />
+                <input class="f-in" id="fEmail" name="email" type="email" maxlength="120" placeholder="ten@congty.vn" autocomplete="email" />
               </div>
               <div class="fg">
                 <label for="fCity">Khu vực</label>
@@ -1530,7 +1531,7 @@
               </div>
               <div class="fg full">
                 <label for="fNote">Ghi chú (quận mong muốn / cấu hình ROI)</label>
-                <textarea class="f-in" id="fNote" name="note" rows="2" placeholder="VD: Quan tâm cụm chung cư Cầu Giấy..."></textarea>
+                <textarea class="f-in" id="fNote" name="note" rows="2" maxlength="500" placeholder="VD: Quan tâm cụm chung cư Cầu Giấy..."></textarea>
               </div>
             </div>
             <button type="submit" class="f-btn" id="formSubmitBtn">Gửi đăng ký hợp tác →</button>
@@ -1566,11 +1567,11 @@
         </div>
       </div>
       <div class="foot-legal">
-        <span>© 2026 Công ty Cổ phần ADELA Building (MST: 0109853976) · <a href="https://adela.com.vn/" target="_blank" rel="noopener" style="color:var(--teal-bright);font-weight:600;">Giải pháp thuộc hệ sinh thái ADELA</a></span>
+        <span>© 2026 Công ty Cổ phần ADELA Building (MST: 0109853976) · <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer" style="color:var(--teal-bright);font-weight:600;">Giải pháp thuộc hệ sinh thái ADELA</a></span>
         <div class="foot-links">
-          <a href="https://adela.com.vn/" target="_blank" rel="noopener">adela.com.vn</a>
-          <a href="https://private.adela.com.vn/" target="_blank" rel="noopener">Private Locker</a>
-          <a href="https://quangcao.adela.com.vn/" target="_blank" rel="noopener">ADELA Ads</a>
+          <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer">adela.com.vn</a>
+          <a href="https://private.adela.com.vn/" target="_blank" rel="noopener noreferrer">Private Locker</a>
+          <a href="https://quangcao.adela.com.vn/" target="_blank" rel="noopener noreferrer">ADELA Ads</a>
           <a href="tel:+84385055578">0385 055 578</a>
         </div>
       </div>
@@ -1741,21 +1742,53 @@
       const showErr = m => { alertBox.textContent = m; alertBox.classList.add('is-visible'); };
       const clearErr = () => { alertBox.textContent = ''; alertBox.classList.remove('is-visible'); };
 
+      const COOLDOWN_MS = 20000;
+      const COOLDOWN_KEY = 'adela_vending_last_submit';
+      let lastSubmitMem = 0;
+      const getLastSubmit = () => {
+        try { return Math.max(lastSubmitMem, parseInt(localStorage.getItem(COOLDOWN_KEY) || '0', 10) || 0); }
+        catch { return lastSubmitMem; }
+      };
+      const setLastSubmit = ts => {
+        lastSubmitMem = ts;
+        try { localStorage.setItem(COOLDOWN_KEY, String(ts)); } catch {}
+      };
+
       if (form) {
         form.addEventListener('submit', async e => {
           e.preventDefault();
           clearErr();
-          const name = document.getElementById('fName').value.trim();
-          const phone = document.getElementById('fPhone').value.trim();
-          const email = document.getElementById('fEmail').value.trim();
+
+          // Anti-bot honeypot check
+          const gotcha = document.getElementById('fGotcha');
+          if (gotcha && gotcha.value.trim() !== '') {
+            form.style.display = 'none';
+            okBox.classList.add('is-visible');
+            return;
+          }
+
+          // Anti-spam submit cooldown (20s)
+          const now = Date.now();
+          const remain = Math.ceil((COOLDOWN_MS - (now - getLastSubmit())) / 1000);
+          if (remain > 0) {
+            return showErr(`Vui lòng chờ ${remain} giây trước khi gửi lại yêu cầu mới.`);
+          }
+
+          const name = document.getElementById('fName').value.trim().slice(0, 80);
+          const phone = document.getElementById('fPhone').value.trim().slice(0, 20);
+          const email = document.getElementById('fEmail').value.trim().slice(0, 120);
           const city = document.getElementById('fCity').value;
           const slots = document.getElementById('fSlots').value;
           const category = document.getElementById('fCategory').value;
-          const note = document.getElementById('fNote').value.trim();
+          const note = document.getElementById('fNote').value.trim().slice(0, 500);
 
           if (!name || !phone) return showErr('Vui lòng nhập họ tên và số điện thoại.');
+          if (/[^0-9+\s().-]/.test(phone)) return showErr('Số điện thoại chứa ký tự không hợp lệ.');
           const digits = phone.replace(/[^0-9]/g, '');
           if (digits.length < 9 || digits.length > 12) return showErr('Số điện thoại chưa hợp lệ (9–11 chữ số).');
+          if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            return showErr('Địa chỉ email chưa đúng định dạng.');
+          }
 
           submitBtn.textContent = 'Đang gửi...';
           submitBtn.disabled = true;
@@ -1774,11 +1807,13 @@
               headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
               body: JSON.stringify({
                 _subject: `[ADELA Mini Vending] Đối tác mới – ${name} (${city})`,
+                _gotcha: '',
                 source: 'vendingmachinelocker.adela.com.vn',
                 name, phone, email, city, slots, category, note
               })
             });
             if (r.ok) {
+              setLastSubmit(Date.now());
               if (typeof gtag === 'function') {
                 gtag('event', 'generate_lead', { event_category: 'partner_form', city, slots, category });
               }

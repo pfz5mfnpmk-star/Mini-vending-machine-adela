@@ -10,8 +10,24 @@
     <xhtml:link rel="alternate" hreflang="vi-VN" href="https://vendingmachinelocker.adela.com.vn/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vendingmachinelocker.adela.com.vn/" />
     <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-sanh-chung-cu.webp</image:loc>
+      <image:title>Cụm tủ bán hàng tự động ADELA Mini Vending tại sảnh chung cư cao cấp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-quet-qr-247.webp</image:loc>
+      <image:title>Khách hàng quét VietQR nhận đồ 24/7 tại tủ ADELA Mini Vending</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-sanh-van-phong.webp</image:loc>
+      <image:title>Tủ bán hàng tự động ADELA Mini Vending tại sảnh văn phòng hạng A</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-chi-tiet-ngan-tu.webp</image:loc>
+      <image:title>Chi tiết ngăn tủ mở rộng ghép module ADELA Mini Vending</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-mini-vending-main.webp</image:loc>
-      <image:title>Tủ bán hàng tự động ADELA Mini Vending tích hợp màn hình và QR Pay</image:title>
+      <image:title>Tủ chính ADELA Mini Vending 26 ngăn tích hợp màn hình và QR Pay</image:title>
     </image:image>
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-mini-vending-expansion.webp</image:loc>

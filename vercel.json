@@ -11,9 +11,15 @@
       ]
     },
     {
-      "source": "/(.*)\\.(webp|jpg|ico|css)",
+      "source": "/(.*)\\.(webp|jpg|css)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(ico|png)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
       ]
     }
   ]

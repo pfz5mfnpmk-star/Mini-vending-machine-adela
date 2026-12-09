@@ -29,7 +29,11 @@
   <meta name="twitter:description" content="100+ tòa nhà sẵn có tại Hà Nội &amp; TP.HCM. Thanh toán QR tự động, quản trị tồn kho real-time. Hotline 0385 055 578." />
   <meta name="twitter:image" content="https://vendingmachinelocker.adela.com.vn/adela-mini-vending-og.jpg" />
 
-  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2" />
+  <link rel="shortcut icon" href="/favicon.ico?v=2" type="image/x-icon" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -1560,7 +1564,7 @@
         </div>
       </div>
       <div class="foot-legal">
-        <span>© 2026 Công ty Cổ phần ADELA Building · MST: 0109853976</span>
+        <span>© 2026 Công ty Cổ phần ADELA Building (MST: 0109853976) · <a href="https://adela.com.vn/" target="_blank" rel="noopener" style="color:var(--teal-bright);font-weight:600;">Giải pháp thuộc hệ sinh thái ADELA</a></span>
         <div class="foot-links">
           <a href="https://adela.com.vn/" target="_blank" rel="noopener">adela.com.vn</a>
           <a href="https://private.adela.com.vn/" target="_blank" rel="noopener">Private Locker</a>
@@ -1754,6 +1758,15 @@
           submitBtn.textContent = 'Đang gửi...';
           submitBtn.disabled = true;
           try {
+            // Sheet Lead khoa: Lead_Vending_Machine_Adela (1tNVGG4_gwhxSVKVcAsuPi18aqlERk8H-DXVZE8bwp5I)
+            const LEAD_WEBHOOK_URL = '';
+            if (LEAD_WEBHOOK_URL) {
+              fetch(LEAD_WEBHOOK_URL, {
+                method: 'POST', mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ source: 'vendingmachinelocker.adela.com.vn', name, phone, email, city, slots, category, note })
+              }).catch(() => {});
+            }
             const r = await fetch('https://formspree.io/f/xojoljzg', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },

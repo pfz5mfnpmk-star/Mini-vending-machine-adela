@@ -1794,25 +1794,44 @@
           submitBtn.disabled = true;
           try {
             // Sheet Lead khoa: Lead_Vending_Machine_Adela (1tNVGG4_gwhxSVKVcAsuPi18aqlERk8H-DXVZE8bwp5I)
-            const LEAD_WEBHOOK_URL = '';
-            if (LEAD_WEBHOOK_URL) {
-              fetch(LEAD_WEBHOOK_URL, {
-                method: 'POST', mode: 'no-cors',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ source: 'vendingmachinelocker.adela.com.vn', name, phone, email, city, slots, category, note })
-              }).catch(() => {});
-            }
-            const r = await fetch('https://formspree.io/f/xojoljzg', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-              body: JSON.stringify({
-                _subject: `[ADELA Mini Vending] Đối tác mới – ${name} (${city})`,
-                _gotcha: '',
-                source: 'vendingmachinelocker.adela.com.vn',
-                name, phone, email, city, slots, category, note
-              })
-            });
-            if (r.ok) {
+            const LEAD_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyJsQDEkFNWAv8dJ0w9N32gZQFxvUvu0MNRUdHjVmOm9TMtT2gossCTpCbWS98jZdB0-w/exec?site=vending';
+            const utmSource = new URLSearchParams(window.location.search).get('utm_source') || 'direct';
+            let sheetSent = false;
+            try {
+              await fetch(LEAD_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify({
+                  site: 'vending',
+                  contact_name: name,
+                  phone,
+                  email_from: email,
+                  partner_name: `${city} · ${slots}`,
+                  description: `Ngành hàng: ${category}${note ? ' | Ghi chú: ' + note : ''}`,
+                  utm_source: utmSource,
+                  _gotcha: ''
+                })
+              });
+              sheetSent = true;
+            } catch {}
+
+            let formspreeOk = false;
+            try {
+              const r = await fetch('https://formspree.io/f/xojoljzg', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({
+                  _subject: `[ADELA Mini Vending] Đối tác mới – ${name} (${city})`,
+                  _gotcha: '',
+                  source: 'vendingmachinelocker.adela.com.vn',
+                  name, phone, email, city, slots, category, note
+                })
+              });
+              formspreeOk = r.ok;
+            } catch {}
+
+            if (sheetSent || formspreeOk) {
               setLastSubmit(Date.now());
               if (typeof gtag === 'function') {
                 gtag('event', 'generate_lead', { event_category: 'partner_form', city, slots, category });

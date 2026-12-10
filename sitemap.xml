@@ -11,27 +11,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vendingmachinelocker.adela.com.vn/" />
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-sanh-chung-cu.webp</image:loc>
-      <image:title>Cụm tủ bán hàng tự động ADELA Mini Vending tại sảnh chung cư cao cấp</image:title>
+      <image:title>Cá»¥m tá»§ bÃ¡n hÃ ng tá»± Äá»ng ADELA Mini Vending táº¡i sáº£nh chung cÆ° cao cáº¥p</image:title>
     </image:image>
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-quet-qr-247.webp</image:loc>
-      <image:title>Khách hàng quét VietQR nhận đồ 24/7 tại tủ ADELA Mini Vending</image:title>
+      <image:title>KhÃ¡ch hÃ ng quÃ©t VietQR nháº­n Äá» 24/7 táº¡i tá»§ ADELA Mini Vending</image:title>
     </image:image>
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-sanh-van-phong.webp</image:loc>
-      <image:title>Tủ bán hàng tự động ADELA Mini Vending tại sảnh văn phòng hạng A</image:title>
+      <image:title>Tá»§ bÃ¡n hÃ ng tá»± Äá»ng ADELA Mini Vending táº¡i sáº£nh vÄn phÃ²ng háº¡ng A</image:title>
     </image:image>
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-vending-chi-tiet-ngan-tu.webp</image:loc>
-      <image:title>Chi tiết ngăn tủ mở rộng ghép module ADELA Mini Vending</image:title>
+      <image:title>Chi tiáº¿t ngÄn tá»§ má» rá»ng ghÃ©p module ADELA Mini Vending</image:title>
     </image:image>
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-mini-vending-main.webp</image:loc>
-      <image:title>Tủ chính ADELA Mini Vending 26 ngăn tích hợp màn hình và QR Pay</image:title>
+      <image:title>Tá»§ chÃ­nh ADELA Mini Vending 26 ngÄn tÃ­ch há»£p mÃ n hÃ¬nh vÃ  QR Pay</image:title>
     </image:image>
     <image:image>
       <image:loc>https://vendingmachinelocker.adela.com.vn/adela-mini-vending-expansion.webp</image:loc>
-      <image:title>Tủ mở rộng ADELA Mini Vending 32 ngăn độc lập</image:title>
+      <image:title>Tá»§ má» rá»ng ADELA Mini Vending 32 ngÄn Äá»c láº­p</image:title>
     </image:image>
   </url>
   <url>
@@ -78,8 +78,14 @@
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/cach-chon-vi-tri-dat-may-ban-hang-tu-dong-chung-cu</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 </urlset>

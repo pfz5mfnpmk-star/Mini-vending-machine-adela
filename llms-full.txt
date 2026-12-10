@@ -39,7 +39,12 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Câu hỏi thường gặp (FAQ)
+## 6. Bộ 5 tiêu chí chọn vị trí đặt tủ bán hàng tự động chung cư & văn phòng (10/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/cach-chon-vi-tri-dat-may-ban-hang-tu-dong-chung-cu
+- Chuyên mục Kiến thức tổng hợp: https://vendingmachinelocker.adela.com.vn/tin-tuc
+- 5 tiêu chí thang 100 điểm: (1) Mật độ thực ở >= 300 căn hộ / 500 nhân sự (30đ), (2) Điểm chạm sảnh thang máy tầng 1 cạnh Smart Locker (25đ), (3) Khoảng trống dịch vụ sau 22h (20đ), (4) Tỷ lệ phí mặt bằng <= 200k/ô/tháng trọn gói (15đ), (5) Điện 24/7 + 4G/WiFi + camera an ninh (10đ). Ưu tiên tòa đạt >= 75/100 điểm.
+
+## 7. Câu hỏi thường gặp (FAQ)
 1. **Vốn tối thiểu để bắt đầu là bao nhiêu?** 3.500.000 đ/ô CAPEX + ~1.000.000 đ/ô vốn hàng tồn kho lưu động đối tác tự chuẩn bị.
 2. **Phí thuê 200.000 đ/ô/tháng đã bao gồm điện, internet và bảo trì chưa?** Đã bao gồm đầy đủ vị trí, điện 24/7, internet, bảo trì phần cứng tủ Smart Locker và hạ tầng quản trị.
 3. **Được bán những ngành hàng nào?** Đồ uống đóng chai/lon, snack đóng gói, nhu yếu phẩm hàng ngày, phụ kiện công nghệ nhỏ gọn, sản phẩm chăm sóc sức khỏe & cá nhân riêng tư hợp pháp tại Việt Nam.

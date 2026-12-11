@@ -768,6 +768,70 @@
       border-color: var(--teal-bright);
       color: #031314;
     }
+    .loc-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .loc-lbl {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-dark-sec);
+      margin-right: 4px;
+    }
+    .loc-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--line-dark);
+      color: var(--on-dark-sec);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 999px;
+      transition: all 0.2s var(--ease);
+    }
+    .loc-btn:hover, .loc-btn.is-active {
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #031314;
+    }
+    .slot-chips {
+      display: flex;
+      gap: 6px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .slot-chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--line-dark);
+      color: var(--on-dark-sec);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      transition: all 0.18s var(--ease);
+    }
+    .slot-chip:hover, .slot-chip.is-active {
+      background: rgba(45, 212, 191, 0.18);
+      border-color: var(--teal-bright);
+      color: var(--teal-bright);
+    }
+    .prefill-badge {
+      display: none;
+      margin-bottom: 12px;
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: rgba(45, 212, 191, 0.12);
+      border: 1px solid rgba(45, 212, 191, 0.32);
+      color: var(--teal-bright);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    .prefill-badge.is-visible { display: block; }
     .roi-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
@@ -1304,7 +1368,7 @@
         <!-- INTERACTIVE ROI STUDIO -->
         <div class="roi-box num" id="tinh-roi">
           <div class="roi-top">
-            <h3>Tính lợi nhuận theo quy mô của bạn</h3>
+            <h3>Tính lợi nhuận &amp; hoàn vốn theo điểm đặt</h3>
             <div class="presets" role="group" aria-label="Kịch bản mẫu">
               <button type="button" class="preset" data-p="low">Thận trọng (1,5 sp)</button>
               <button type="button" class="preset is-active" data-p="std">Tiêu chuẩn (3 sp)</button>
@@ -1312,14 +1376,27 @@
             </div>
           </div>
 
+          <div class="loc-bar" role="group" aria-label="Chọn loại địa điểm đặt tủ">
+            <span class="loc-lbl">Loại địa điểm:</span>
+            <button type="button" class="loc-btn is-active" data-loc="chung-cu">Chung cư</button>
+            <button type="button" class="loc-btn" data-loc="van-phong">Văn phòng</button>
+            <button type="button" class="loc-btn" data-loc="ky-tuc-xa">Ký túc xá / CHDV</button>
+          </div>
+
           <div class="roi-grid">
             <div class="sliders">
               <div class="s-card">
                 <div class="s-head">
-                  <label for="inSlots">Số ô đầu tư</label>
+                  <label for="inSlots">Số ô đầu tư (1–10+ ô)</label>
                   <span class="s-val"><span id="vSlots">5</span> ô</span>
                 </div>
                 <input type="range" id="inSlots" min="1" max="50" step="1" value="5" />
+                <div class="slot-chips" role="group" aria-label="Chọn nhanh số ô">
+                  <button type="button" class="slot-chip" data-s="1">1 ô</button>
+                  <button type="button" class="slot-chip" data-s="2">2 ô</button>
+                  <button type="button" class="slot-chip is-active" data-s="5">5 ô</button>
+                  <button type="button" class="slot-chip" data-s="10">10 ô</button>
+                </div>
               </div>
 
               <div class="s-card">
@@ -1362,7 +1439,7 @@
               </div>
 
               <button type="button" class="btn-pro" id="applyRoiBtn" style="width:100%;">
-                Nhận danh sách điểm cho cấu hình này →
+                Nhận tư vấn đúng phương án đầu tư này →
               </button>
             </div>
           </div>
@@ -1484,6 +1561,7 @@
         </div>
 
         <div class="form-card">
+          <div class="prefill-badge" id="prefillBadge" role="status" aria-live="polite"></div>
           <div class="f-alert" id="formAlert" role="alert"></div>
 
           <form id="partnerForm" novalidate>
@@ -1638,15 +1716,44 @@
         });
       });
 
-      // Interactive ROI Studio
+      // Interactive ROI Studio (Location + Slots + GA4 + Safe Prefill)
       const CAPEX = 3500000, RENT = 200000, DAYS = 30;
       const inSlots = document.getElementById('inSlots');
       const inSpd = document.getElementById('inSpd');
       const inPrice = document.getElementById('inPrice');
       const inMargin = document.getElementById('inMargin');
       const presets = document.querySelectorAll('.preset');
+      const locBtns = document.querySelectorAll('.loc-btn');
+      const slotChips = document.querySelectorAll('.slot-chip');
+      const prefillBadge = document.getElementById('prefillBadge');
       const fmt = n => Math.round(n).toLocaleString('vi-VN') + ' đ';
+
+      const locMap = {
+        'chung-cu': { label: 'Chung cư', spd: 3, price: 45000, margin: 40 },
+        'van-phong': { label: 'Văn phòng', spd: 3.5, price: 35000, margin: 38 },
+        'ky-tuc-xa': { label: 'Ký túc xá / CHDV', spd: 4, price: 30000, margin: 35 }
+      };
+      let currentLoc = 'chung-cu';
       let calc = {};
+      let gaCalcTimer = null;
+
+      function trackCalc(trigger) {
+        if (typeof gtag !== 'function') return;
+        clearTimeout(gaCalcTimer);
+        gaCalcTimer = setTimeout(() => {
+          gtag('event', 'calculator_interact', {
+            event_category: 'roi_calculator',
+            trigger,
+            location_type: currentLoc,
+            slots: calc.slots,
+            spd: calc.spd
+          });
+        }, 650);
+      }
+
+      function syncSlotChips(slots) {
+        slotChips.forEach(c => c.classList.toggle('is-active', parseInt(c.getAttribute('data-s'), 10) === slots));
+      }
 
       function syncRoi() {
         const slots = parseInt(inSlots.value, 10);
@@ -1658,6 +1765,7 @@
         document.getElementById('vSpd').textContent = String(spd).replace('.', ',');
         document.getElementById('vPrice').textContent = price.toLocaleString('vi-VN');
         document.getElementById('vMargin').textContent = margin;
+        syncSlotChips(slots);
 
         const rev = slots * spd * DAYS * price;
         const gross = rev * (margin / 100);
@@ -1672,21 +1780,67 @@
         document.getElementById('oCapex').textContent = fmt(capex);
 
         const pb = document.getElementById('oPb');
+        let pbLabel = 'chưa hòa vốn';
         if (net > 0) {
           const m = (capex / net).toFixed(1).replace('.', ',');
-          pb.textContent = `Hoàn vốn CAPEX trong ~${m} tháng`;
+          pbLabel = `~${m} tháng`;
+          pb.textContent = `Hoàn vốn CAPEX trong ${pbLabel}`;
           pb.classList.remove('is-warn');
-          calc = { slots, spd, price, margin, net };
         } else {
           pb.textContent = 'Chưa đạt điểm hòa vốn — tăng sản lượng hoặc giá bán';
           pb.classList.add('is-warn');
-          calc = { slots, spd, price, margin, net };
+        }
+        calc = { loc: currentLoc, locLabel: locMap[currentLoc].label, slots, spd, price, margin, rev, rent, net, capex, pbLabel };
+      }
+
+      function prefillLeadForm(scrollToForm) {
+        const fSlots = document.getElementById('fSlots');
+        const fNote = document.getElementById('fNote');
+        if (fSlots) {
+          if (calc.slots <= 5) fSlots.value = '1–5 ô (Thử nghiệm)';
+          else if (calc.slots <= 10) fSlots.value = '5–10 ô (Mở cụm điểm)';
+          else if (calc.slots <= 20) fSlots.value = '10–20 ô (Phủ khu vực)';
+          else fSlots.value = 'Trên 20 ô (Đối tác chuỗi)';
+        }
+        const summary = `Phương án ROI [${calc.locLabel}]: ${calc.slots} ô · ${String(calc.spd).replace('.', ',')} sp/ô/ngày · giá TB ${calc.price.toLocaleString('vi-VN')} đ · biên ${calc.margin}% → lãi ròng ước tính ${fmt(calc.net)}/tháng (hoàn CAPEX ${calc.pbLabel}).`;
+        if (fNote) fNote.value = summary.slice(0, 500);
+        if (prefillBadge) {
+          prefillBadge.textContent = `Đã chọn phương án: ${calc.locLabel} · ${calc.slots} ô · Lãi ròng dự kiến ${fmt(calc.net)}/tháng (hoàn vốn ${calc.pbLabel})`;
+          prefillBadge.classList.add('is-visible');
+        }
+        if (scrollToForm) {
+          document.getElementById('dang-ky')?.scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => document.getElementById('fName')?.focus({ preventScroll: true }), 420);
         }
       }
 
       [inSlots, inSpd, inPrice, inMargin].forEach(el => el && el.addEventListener('input', () => {
         presets.forEach(b => b.classList.remove('is-active'));
         syncRoi();
+        trackCalc('slider');
+      }));
+
+      locBtns.forEach(btn => btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-loc');
+        const cfg = locMap[key];
+        if (!cfg) return;
+        currentLoc = key;
+        locBtns.forEach(b => b.classList.toggle('is-active', b === btn));
+        presets.forEach(b => b.classList.remove('is-active'));
+        inSpd.value = cfg.spd;
+        inPrice.value = cfg.price;
+        inMargin.value = cfg.margin;
+        syncRoi();
+        trackCalc('location');
+      }));
+
+      slotChips.forEach(chip => chip.addEventListener('click', () => {
+        const s = parseInt(chip.getAttribute('data-s'), 10);
+        if (!isNaN(s) && s >= 1 && s <= 50) {
+          inSlots.value = s;
+          syncRoi();
+          trackCalc('slot_chip');
+        }
       }));
 
       const pVals = { low: 1.5, std: 3, high: 5 };
@@ -1697,25 +1851,43 @@
         inPrice.value = 45000;
         inMargin.value = 40;
         syncRoi();
+        trackCalc('preset');
       }));
-      syncRoi();
+
+      // Safe query-param hydration (?loc=chung-cu|van-phong|ky-tuc-xa&slots=1..50&prefill=1)
+      (function hydrateFromParams() {
+        const qs = new URLSearchParams(window.location.search);
+        const qLoc = qs.get('loc');
+        if (qLoc && Object.prototype.hasOwnProperty.call(locMap, qLoc)) {
+          currentLoc = qLoc;
+          const cfg = locMap[qLoc];
+          locBtns.forEach(b => b.classList.toggle('is-active', b.getAttribute('data-loc') === qLoc));
+          inSpd.value = cfg.spd;
+          inPrice.value = cfg.price;
+          inMargin.value = cfg.margin;
+        }
+        const qSlots = parseInt(qs.get('slots') || '', 10);
+        if (!isNaN(qSlots) && qSlots >= 1 && qSlots <= 50) {
+          inSlots.value = qSlots;
+        }
+        syncRoi();
+        if (qs.get('prefill') === '1') {
+          prefillLeadForm(false);
+        }
+      })();
 
       const applyBtn = document.getElementById('applyRoiBtn');
       if (applyBtn) {
         applyBtn.addEventListener('click', () => {
-          const fSlots = document.getElementById('fSlots');
-          const fNote = document.getElementById('fNote');
-          if (fSlots) {
-            if (calc.slots <= 5) fSlots.value = '1–5 ô (Thử nghiệm)';
-            else if (calc.slots <= 10) fSlots.value = '5–10 ô (Mở cụm điểm)';
-            else if (calc.slots <= 20) fSlots.value = '10–20 ô (Phủ khu vực)';
-            else fSlots.value = 'Trên 20 ô (Đối tác chuỗi)';
+          prefillLeadForm(true);
+          if (typeof gtag === 'function') {
+            gtag('event', 'cta_prefill_lead', {
+              event_category: 'roi_calculator',
+              location_type: calc.loc,
+              slots: calc.slots,
+              est_net_monthly: Math.round(calc.net)
+            });
           }
-          if (fNote) {
-            fNote.value = `Cấu hình ROI: ${calc.slots} ô · ${String(calc.spd).replace('.', ',')} sp/ngày · giá TB ${calc.price.toLocaleString('vi-VN')} đ · biên ${calc.margin}% (ước tính ${fmt(calc.net)}/tháng).`;
-          }
-          document.getElementById('dang-ky')?.scrollIntoView({ behavior: 'smooth' });
-          setTimeout(() => document.getElementById('fName')?.focus({ preventScroll: true }), 420);
         });
       }
 

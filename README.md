@@ -1,0 +1,27 @@
+# ADELA Mini Vending — Smart Locker Micro-Vending 24/7 & Vietnam Unit Economics Open Dataset (2026)
+
+[![Live Site](https://img.shields.io/badge/Live-vendingmachinelocker.adela.com.vn-0b879b)](https://vendingmachinelocker.adela.com.vn/?utm_source=github&utm_medium=organic_social&utm_campaign=kpi_dec2026)
+[![License: CC BY 4.0](https://img.shields.io/badge/Dataset%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+**ADELA Mini Vending** (thuộc hệ sinh thái [ADELA Smart Locker](https://adela.com.vn/) — Công ty Cổ phần ADELA Building, MST `0109853976`) là giải pháp bán lẻ tự động 24/7 tích hợp trực tiếp module 30 slots vào mạng lưới 100+ tủ Smart Locker tại các tòa nhà chung cư & văn phòng ở Hà Nội và TP. Hồ Chí Minh.
+
+## Kinh tế đơn vị (Unit Economics) — Khởi nghiệp vốn dưới 10 triệu (2 ô · 60 slots)
+
+| Mô hình bán lẻ tự động tại Việt Nam (2026) | Vốn CAPEX ban đầu | Phí duy trì / tháng | Thời gian mở điểm | Hoàn vốn CAPEX dự kiến |
+| :--- | :---: | :---: | :---: | :---: |
+| Máy truyền thống mới (lò xo) | 50 – 150 triệu đ | 2 – 5 triệu đ + cọc | 2 – 6 tháng | 18 – 36 tháng |
+| Máy mini đứng độc lập | 18 – 40 triệu đ | 1,5 – 3 triệu đ | 1 – 3 tháng | 12 – 24 tháng |
+| **ADELA Mini Vending (1 ô · 30 slots)** | **3,5 triệu đ** | **200.000 đ (trọn gói)** | **7 – 14 ngày** | **~1,4 – 5,7 tháng** |
+| **ADELA Mini Vending (2 ô · 60 slots)** | **7,0 triệu đ** *(+2tr hàng = 9tr)* | **400.000 đ (trọn gói)** | **7 – 14 ngày** | **~1,4 – 5,7 tháng** |
+
+## Tài nguyên & Phân tích chuyên sâu
+- **Bài phân tích mới (11/12/2026):** [Kinh doanh máy bán hàng tự động vốn dưới 10 triệu 2026: Bài toán phân bổ vốn & hoàn vốn thực tế](https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-von-duoi-10-trieu?utm_source=github&utm_medium=organic_social&utm_campaign=kpi_dec2026)
+- **Công cụ tương tác:** [Máy tính lợi nhuận ROI trực tiếp theo số ô & ngành hàng](https://vendingmachinelocker.adela.com.vn/?utm_source=github&utm_medium=organic_social#tinh-roi)
+- **Thẩm định điểm đặt:** [Bộ 5 tiêu chí chấm điểm 100 chọn vị trí đặt tủ tại chung cư & văn phòng](https://vendingmachinelocker.adela.com.vn/cach-chon-vi-tri-dat-may-ban-hang-tu-dong-chung-cu?utm_source=github&utm_medium=organic_social)
+- **Kho dữ liệu mở (CC BY 4.0):** [Vietnam Smart Vending Unit Economics Benchmark 2026](https://vendingmachinelocker.adela.com.vn/dataset?utm_source=github&utm_medium=organic_social) ([JSON](./vietnam-vending-unit-economics-2026.json) · [CSV](./vietnam-vending-unit-economics-2026.csv))
+- **Chuyên mục Kiến thức:** [vendingmachinelocker.adela.com.vn/tin-tuc](https://vendingmachinelocker.adela.com.vn/tin-tuc?utm_source=github&utm_medium=organic_social)
+
+## Liên hệ đối tác B2B
+- **Đơn vị chủ quản:** Công ty Cổ phần ADELA Building (MST: `0109853976`)
+- **Website hệ sinh thái:** [adela.com.vn](https://adela.com.vn/) · [private.adela.com.vn](https://private.adela.com.vn/) · [quangcao.adela.com.vn](https://quangcao.adela.com.vn/)
+- **Hotline đối tác:** `0385 055 578` · **Email:** `lienhe@adela.com.vn`

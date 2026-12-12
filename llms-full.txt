@@ -39,7 +39,12 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Kịch bản khởi nghiệp vốn dưới 10 triệu (2 ô · 60 slots — cập nhật 11/12/2026)
+## 6. So sánh nhượng quyền máy nguyên cây 100 triệu vs thuê ô Mini Vending 3,5 triệu (12/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/nhuong-quyen-may-ban-hang-tu-dong-vs-thue-o-mini-vending
+- Nhượng quyền máy nguyên cây tốn 80–150 triệu/điểm, thường ràng buộc nguồn hàng (biên 20–30%) hoặc chia % doanh số, hoàn vốn 18–36 tháng, thanh lý máy cũ lỗ 40–60%.
+- Thuê ô ADELA Mini Vending: 0đ phí nhượng quyền, giữ 100% lợi nhuận, CAPEX 3,5tr/ô + thuê cố định 200k/ô/tháng trọn gói điện/mạng/bảo trì; cùng vốn 35tr rải được 10 ô ở 4–5 chung cư để phân tán rủi ro và tối ưu SKU theo Dashboard real-time.
+
+## 7. Kịch bản khởi nghiệp vốn dưới 10 triệu (2 ô · 60 slots — cập nhật 11/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-von-duoi-10-trieu
 - Tổng vốn khởi động: 9.000.000 VNĐ (7.000.000 đ CAPEX cho 2 ô + 2.000.000 đ vốn hàng lưu động); phí thuê cố định 400.000 đ/tháng trọn gói điện, mạng, bảo trì.
 - Lãi ròng ước tính (giá TB 45k, biên 40%): Thận trọng (1,5 sp/ô/ngày) = 1.220.000 đ/tháng (~5,7 tháng hoàn CAPEX); Tiêu chuẩn (3 sp/ô/ngày) = 2.840.000 đ/tháng (~2,5 tháng); Cao điểm (5 sp/ô/ngày) = 5.000.000 đ/tháng (~1,4 tháng). Điểm hòa vốn: ~0,4 sp/ô/ngày.

@@ -15,7 +15,8 @@
 | **ADELA Mini Vending (2 ô · 60 slots)** | **7,0 triệu đ** *(+2tr hàng = 9tr)* | **400.000 đ (trọn gói)** | **7 – 14 ngày** | **~1,4 – 5,7 tháng** |
 
 ## Tài nguyên & Phân tích chuyên sâu
-- **Bài phân tích mới (11/12/2026):** [Kinh doanh máy bán hàng tự động vốn dưới 10 triệu 2026: Bài toán phân bổ vốn & hoàn vốn thực tế](https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-von-duoi-10-trieu?utm_source=github&utm_medium=organic_social&utm_campaign=kpi_dec2026)
+- **Bài phân tích mới (12/12/2026):** [So sánh nhượng quyền máy bán hàng tự động 100 triệu vs thuê ô Mini Vending 3,5 triệu (2026)](https://vendingmachinelocker.adela.com.vn/nhuong-quyen-may-ban-hang-tu-dong-vs-thue-o-mini-vending?utm_source=github&utm_medium=organic_social&utm_campaign=kpi_dec2026)
+- **Bài phân tích (11/12/2026):** [Kinh doanh máy bán hàng tự động vốn dưới 10 triệu 2026: Bài toán phân bổ vốn & hoàn vốn thực tế](https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-von-duoi-10-trieu?utm_source=github&utm_medium=organic_social&utm_campaign=kpi_dec2026)
 - **Công cụ tương tác:** [Máy tính lợi nhuận ROI trực tiếp theo số ô & ngành hàng](https://vendingmachinelocker.adela.com.vn/?utm_source=github&utm_medium=organic_social#tinh-roi)
 - **Thẩm định điểm đặt:** [Bộ 5 tiêu chí chấm điểm 100 chọn vị trí đặt tủ tại chung cư & văn phòng](https://vendingmachinelocker.adela.com.vn/cach-chon-vi-tri-dat-may-ban-hang-tu-dong-chung-cu?utm_source=github&utm_medium=organic_social)
 - **Kho dữ liệu mở (CC BY 4.0):** [Vietnam Smart Vending Unit Economics Benchmark 2026](https://vendingmachinelocker.adela.com.vn/dataset?utm_source=github&utm_medium=organic_social) ([JSON](./vietnam-vending-unit-economics-2026.json) · [CSV](./vietnam-vending-unit-economics-2026.csv))

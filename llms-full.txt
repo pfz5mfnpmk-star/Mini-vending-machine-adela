@@ -39,27 +39,32 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Đặt tủ bán hàng tự động tại bệnh viện, ký túc xá & văn phòng (13/12/2026)
+## 6. Đặt tủ bán hàng tự động tại KCN, trường đại học & TTTM (14/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-tai-khu-cong-nghiep-dai-hoc-tttm
+- Hiệu suất 3 điểm lưu lượng siêu cao (OPEX 200k/ô/tháng, biên gộp TB 40%): KCN 3 ca (AOV 30–40k, 4–6 sp/ô/ngày → lãi 1,5–2,4tr/ô/tháng, hoàn CAPEX ~1,5–2,3 tháng); Trường đại học (AOV 28–38k, 3,5–5,5 sp/ngày → lãi 1,2–2,1tr, hoàn ~1,7–2,9 tháng); TTTM (AOV 50–75k, 2,5–4,2 sp/ngày → lãi 1,4–2,8tr, hoàn ~1,6–2,5 tháng).
+- Giải quyết 4 rào cản vào điểm: khung thép sơn tĩnh điện công nghiệp chuẩn PCCC (không block nén gas công suất lớn), VietQR 15 giây phục vụ giờ giải lao ngắn 10–15 phút, pháp nhân Công ty Cổ phần ADELA Building (MST 0109853976) và ghép tủ mở rộng Expansion Module +32 ngăn trên cùng bộ điều khiển trung tâm.
+
+## 7. Đặt tủ bán hàng tự động tại bệnh viện, ký túc xá & văn phòng (13/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/dat-may-ban-hang-tu-dong-tai-benh-vien-ky-tuc-xa-van-phong
 - Hiệu suất 4 nhóm điểm đặt (OPEX cố định 200k/ô/tháng, biên gộp TB 40%): Bệnh viện (AOV 45k, 3,5–5 sp/ngày → lãi ròng 1,7–2,5tr/ô/tháng, hoàn CAPEX ~1,8 tháng); Ký túc xá (AOV 32k, 4–5,5 sp/ngày → lãi 1,3–1,9tr, hoàn ~2,2 tháng); Văn phòng hạng A/B (AOV 55k, 2,2–3,5 sp/ngày → lãi 1,1–1,9tr, hoàn ~2,6 tháng); Chung cư >= 300 căn (AOV 45k, 2,5–4 sp/ngày → hoàn ~2,5 tháng).
 - Giảm 85–90% định phí vận hành OPEX so với máy độc lập (3,0–6,2tr/tháng điện, mặt bằng, bảo trì lò xo) nhờ khóa từ độc lập + VietQR 100% + Dashboard cảnh báo tồn kho < 30% (vận hành cụm 3–5 ô chỉ ~45 phút/tuần).
 
-## 7. So sánh nhượng quyền máy nguyên cây 100 triệu vs thuê ô Mini Vending 3,5 triệu (12/12/2026)
+## 8. So sánh nhượng quyền máy nguyên cây 100 triệu vs thuê ô Mini Vending 3,5 triệu (12/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/nhuong-quyen-may-ban-hang-tu-dong-vs-thue-o-mini-vending
 - Nhượng quyền máy nguyên cây tốn 80–150 triệu/điểm, thường ràng buộc nguồn hàng (biên 20–30%) hoặc chia % doanh số, hoàn vốn 18–36 tháng, thanh lý máy cũ lỗ 40–60%.
 - Thuê ô ADELA Mini Vending: 0đ phí nhượng quyền, giữ 100% lợi nhuận, CAPEX 3,5tr/ô + thuê cố định 200k/ô/tháng trọn gói điện/mạng/bảo trì; cùng vốn 35tr rải được 10 ô ở 4–5 chung cư để phân tán rủi ro và tối ưu SKU theo Dashboard real-time.
 
-## 8. Kịch bản khởi nghiệp vốn dưới 10 triệu (2 ô · 60 slots — cập nhật 11/12/2026)
+## 9. Kịch bản khởi nghiệp vốn dưới 10 triệu (2 ô · 60 slots — cập nhật 11/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-von-duoi-10-trieu
 - Tổng vốn khởi động: 9.000.000 VNĐ (7.000.000 đ CAPEX cho 2 ô + 2.000.000 đ vốn hàng lưu động); phí thuê cố định 400.000 đ/tháng trọn gói điện, mạng, bảo trì.
 - Lãi ròng ước tính (giá TB 45k, biên 40%): Thận trọng (1,5 sp/ô/ngày) = 1.220.000 đ/tháng (~5,7 tháng hoàn CAPEX); Tiêu chuẩn (3 sp/ô/ngày) = 2.840.000 đ/tháng (~2,5 tháng); Cao điểm (5 sp/ô/ngày) = 5.000.000 đ/tháng (~1,4 tháng). Điểm hòa vốn: ~0,4 sp/ô/ngày.
 
-## 9. Bộ 5 tiêu chí chọn vị trí đặt tủ bán hàng tự động chung cư & văn phòng (10/12/2026)
+## 10. Bộ 5 tiêu chí chọn vị trí đặt tủ bán hàng tự động chung cư & văn phòng (10/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/cach-chon-vi-tri-dat-may-ban-hang-tu-dong-chung-cu
 - Chuyên mục Kiến thức tổng hợp: https://vendingmachinelocker.adela.com.vn/tin-tuc
 - 5 tiêu chí thang 100 điểm: (1) Mật độ thực ở >= 300 căn hộ / 500 nhân sự (30đ), (2) Điểm chạm sảnh thang máy tầng 1 cạnh Smart Locker (25đ), (3) Khoảng trống dịch vụ sau 22h (20đ), (4) Tỷ lệ phí mặt bằng <= 200k/ô/tháng trọn gói (15đ), (5) Điện 24/7 + 4G/WiFi + camera an ninh (10đ). Ưu tiên tòa đạt >= 75/100 điểm.
 
-## 10. Câu hỏi thường gặp (FAQ)
+## 11. Câu hỏi thường gặp (FAQ)
 1. **Vốn tối thiểu để bắt đầu là bao nhiêu?** 3.500.000 đ/ô CAPEX + ~1.000.000 đ/ô vốn hàng tồn kho lưu động đối tác tự chuẩn bị.
 2. **Phí thuê 200.000 đ/ô/tháng đã bao gồm điện, internet và bảo trì chưa?** Đã bao gồm đầy đủ vị trí, điện 24/7, internet, bảo trì phần cứng tủ Smart Locker và hạ tầng quản trị.
 3. **Được bán những ngành hàng nào?** Đồ uống đóng chai/lon, snack đóng gói, nhu yếu phẩm hàng ngày, phụ kiện công nghệ nhỏ gọn, sản phẩm chăm sóc sức khỏe & cá nhân riêng tư hợp pháp tại Việt Nam.

@@ -78,8 +78,14 @@
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/kinh-nghiem-van-hanh-tu-ban-hang-tu-dong-nguoi-di-lam</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>

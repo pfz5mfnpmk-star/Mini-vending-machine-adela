@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="vi-VN" href="https://vendingmachinelocker.adela.com.vn/" />
@@ -36,43 +36,43 @@
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/chi-phi-kinh-doanh-may-ban-hang-tu-dong</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/so-sanh-vending-truyen-thong-va-mini-vending</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/kinh-nghiem-chon-mat-hang-may-ban-hang-tu-dong</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/dataset</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/about</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/privacy</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/terms</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -87,34 +87,74 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-90-ngay-nguoi-di-lam-pnl.webp</image:loc>
+      <image:title>Biểu đồ tăng trưởng lãi ròng 90 ngày cụm 3 ô ADELA Mini Vending</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-90-ngay-quy-trinh-40-phut.webp</image:loc>
+      <image:title>Quy trình vận hành 40 phút sáng Chủ Nhật cho người đi làm</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-tai-khu-cong-nghiep-dai-hoc-tttm</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-kcn-dai-hoc-tttm-3-ca.webp</image:loc>
+      <image:title>Đơn vị kinh tế đặt tủ bán hàng tự động tại KCN 3 ca, đại học và TTTM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-kcn-mo-rong-32-ngan.webp</image:loc>
+      <image:title>Lộ trình 3 chặng mở rộng cụm tủ +32 ngăn Expansion Module</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/dat-may-ban-hang-tu-dong-tai-benh-vien-ky-tuc-xa-van-phong</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-benh-vien-ktx-van-phong-opex.webp</image:loc>
+      <image:title>Cắt giảm 85-90% chi phí vận hành OPEX về 200.000đ/ô/tháng</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-benh-vien-ktx-khung-gio-vang.webp</image:loc>
+      <image:title>Bản đồ khung giờ vàng 24h tại bệnh viện, ký túc xá, văn phòng và chung cư</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/nhuong-quyen-may-ban-hang-tu-dong-vs-thue-o-mini-vending</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-nhuong-quyen-100tr-vs-thue-o.webp</image:loc>
+      <image:title>So sánh 1 máy nhượng quyền 100tr và 10 ô Mini Vending rải 5 tòa nhà</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-nhuong-quyen-stress-test.webp</image:loc>
+      <image:title>Biểu đồ Stress Test ngân sách 100 triệu và biên độ an toàn vốn</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-von-duoi-10-trieu</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-von-duoi-10tr-phan-bo.webp</image:loc>
+      <image:title>Phân bổ 9 triệu đồng khởi động 2 ô ADELA Mini Vending (60 ngăn)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-von-duoi-10tr-roi-3-kich-ban.webp</image:loc>
+      <image:title>So sánh 3 kịch bản lãi ròng và hoàn vốn CAPEX 7 triệu đồng</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/cach-chon-vi-tri-dat-may-ban-hang-tu-dong-chung-cu</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

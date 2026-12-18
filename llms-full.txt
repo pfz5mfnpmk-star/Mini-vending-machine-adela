@@ -39,7 +39,12 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Kịch bản 90 ngày vận hành 3 ô cho người đi làm văn phòng (15/12/2026)
+## 6. Thanh toán VietQR động 15 giây và đối soát doanh thu 24/7 (18/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/thanh-toan-vietqr-doi-soat-doanh-thu-tu-ban-hang-tu-dong
+- Quy trình 4 bước 15 giây: Chọn ngăn sinh mã VietQR động kèm mã phiên duy nhất → Khách quét trên 40+ app ngân hàng → Webhook báo có thật từ ngân hàng xác thực (0% rủi ro biên lai giả) → Bật khóa từ đúng ngăn & trừ tồn kho tức thời trên Dashboard.
+- Loại bỏ hoàn toàn 300k–700k/tháng bảo trì đầu đọc tiền mặt, cắt sạch 3–6% sai lệch kiểm kê thủ công và giảm thời gian mua từ 35–60 giây xuống ~15 giây; đối tác hưởng 100% doanh thu bán hàng sau phí cố định 200k/ô/tháng.
+
+## 7. Kịch bản 90 ngày vận hành 3 ô cho người đi làm văn phòng (15/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/kinh-nghiem-van-hanh-tu-ban-hang-tu-dong-nguoi-di-lam
 - Ngân sách khởi điểm: 12.500.000 VNĐ (10.500.000 đ CAPEX cho 3 ô + 2.000.000 đ vốn hàng lưu động); OPEX cố định 600.000 đ/tháng trọn gói điện/mạng/bảo trì.
 - Diễn biến P&L 3 tháng (cụm 3 ô = 90 ngăn, kết hợp 2 chung cư + 1 văn phòng): Tháng 1 (2,0 sp/ô/ngày, AOV 42k, biên 38% → lãi ròng 2,27tr); Tháng 2 sau lọc SKU (3,0 sp/ô/ngày, AOV 46k, biên 42% → lãi ròng 4,62tr); Tháng 3 ổn định (3,3 sp/ô/ngày, AOV 47k, biên 43% → lãi ròng 5,40tr, chỉ tốn ~40 phút tiếp hàng sáng Chủ Nhật mỗi tuần). Lũy kế 90 ngày thu hồi gần trọn CAPEX 10,5 triệu.

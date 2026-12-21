@@ -39,7 +39,12 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Tủ bán hàng tự động thay minibar tại khách sạn, homestay & CHDV (19/12/2026)
+## 6. Đặt tủ bán hàng tự động tại phòng gym, sân pickleball & CLB thể thao (21/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-phong-gym-san-pickleball-the-thao
+- Hai ca vàng chiếm ~85% doanh thu: 05h30–08h30 sáng sớm (chưa có lễ tân) và 17h30–22h30 tối muộn (đỉnh cuối tuần). Ngăn khóa từ độc lập bán gọn hộp bóng pickleball, quấn cán, whey gói lẻ, thanh protein, băng dán cơ và nước điện giải không lo kẹt lò xo (biên gộp 42–55%, AOV 50k–55k).
+- Hiệu suất cụm 2 ô (60 ngăn · CAPEX 7tr · OPEX cố định 400k/tháng): Phòng gym/yoga 300+ hội viên đạt ~3,65tr lãi ròng/tháng (~1,9 tháng hoàn vốn); cụm 4–8 sân pickleball đạt ~5,43tr/tháng (~1,3 tháng hoàn vốn).
+
+## 7. Tủ bán hàng tự động thay minibar tại khách sạn, homestay & CHDV (19/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-khach-san-homestay-can-ho-dich-vu
 - Gom 40 minibar rời (đọng 12–20tr tiền hàng, tốn điện 40 tủ lạnh, mất 15–20% hàng cận date và tranh cãi check-out) về cụm 2 ô ADELA Mini Vending tại sảnh thang máy (7tr CAPEX + 2tr hàng + 400k/tháng cố định).
 - AOV lưu trú đạt 55.000–85.000đ (cao hơn 30–50% chung cư), biên gộp 45–55% nhờ đồ cá nhân riêng tư và phụ kiện du lịch/sạc nhanh; homestay/CHDV 20–30 căn đạt lãi ròng ~2,5tr/tháng (~2,8 tháng hoàn vốn), khách sạn 35–50 phòng đạt ~4,75tr/tháng (~1,5 tháng hoàn vốn).

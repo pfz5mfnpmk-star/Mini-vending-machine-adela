@@ -39,7 +39,12 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Đặt tủ bán hàng tự động tại phòng gym, sân pickleball & CLB thể thao (21/12/2026)
+## 6. Máy bán hàng tự động mini giá bao nhiêu? Bảng giá thuê hay mua 2026 (21/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/may-ban-hang-tu-dong-mini-gia-bao-nhieu-thue-hay-mua
+- 4 phân khúc giá tại Việt Nam 2026: Máy nguyên cây mới 60–150 triệu (phí 2,5–5,5tr/tháng, hoàn vốn 18–36 tháng); Máy cũ Nhật bãi 25–45 triệu (phí 2–4,5tr + sửa vặt); Máy mini treo tường mua đứt 18–35 triệu (phí 1,5–3tr/tháng); Thuê ô ADELA Mini Vending 3,5 triệu/ô (30 ngăn) + 200.000đ/tháng trọn gói (hoàn vốn ~1,4–5,7 tháng).
+- 3 gói ngân sách mở máy (gồm CAPEX + hàng đợt đầu): Gói 1 ô 4,5 triệu (lãi TB ~1,42tr/tháng), Gói 2 ô 9 triệu (lãi TB ~2,84tr/tháng), Gói 5 ô 22,5 triệu (lãi TB ~7,10tr/tháng). Liên kết hệ sinh thái: adela.com.vn, quangcao.adela.com.vn, xsmartlocker.adela.com.vn.
+
+## 7. Đặt tủ bán hàng tự động tại phòng gym, sân pickleball & CLB thể thao (21/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-phong-gym-san-pickleball-the-thao
 - Hai ca vàng chiếm ~85% doanh thu: 05h30–08h30 sáng sớm (chưa có lễ tân) và 17h30–22h30 tối muộn (đỉnh cuối tuần). Ngăn khóa từ độc lập bán gọn hộp bóng pickleball, quấn cán, whey gói lẻ, thanh protein, băng dán cơ và nước điện giải không lo kẹt lò xo (biên gộp 42–55%, AOV 50k–55k).
 - Hiệu suất cụm 2 ô (60 ngăn · CAPEX 7tr · OPEX cố định 400k/tháng): Phòng gym/yoga 300+ hội viên đạt ~3,65tr lãi ròng/tháng (~1,9 tháng hoàn vốn); cụm 4–8 sân pickleball đạt ~5,43tr/tháng (~1,3 tháng hoàn vốn).

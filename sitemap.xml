@@ -78,9 +78,23 @@
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-phong-gym-san-pickleball-the-thao</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-gym-pickleball-top-sku-the-thao.webp</image:loc>
+      <image:title>Top 4 nhóm hàng biên lãi 42-55% tại phòng gym và sân pickleball</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-gym-pickleball-roi-2-ca-vang.webp</image:loc>
+      <image:title>So sánh lợi nhuận cụm 2 ô tại phòng gym và cụm sân pickleball</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vendingmachinelocker.adela.com.vn/dat-tu-ban-hang-tu-dong-khach-san-homestay-can-ho-dich-vu</loc>

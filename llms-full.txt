@@ -8,6 +8,9 @@
   - Mạng lưới Smart Locker giao nhận hàng: https://adela.com.vn/
   - Tủ thông minh cá nhân (biệt thự & căn hộ): https://private.adela.com.vn/
   - Quảng cáo màn hình & tủ tại tòa nhà: https://quangcao.adela.com.vn/
+  - Tủ thông minh sân Pickleball & thể thao: https://xsmartlocker.adela.com.vn/
+  - Giải pháp tủ giải trí Bar & Pub: https://bar.adela.com.vn/
+  - Kênh Blog kỹ thuật: https://tramgiaonhanadela.blogspot.com/
 - **Kênh chính thức:** Facebook (https://www.facebook.com/tramgiaonhando) · YouTube (https://www.youtube.com/@adela8499)
 - **Liên hệ B2B:** Hotline 0385 055 578 | Email lienhe@adela.com.vn | Trụ sở: Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội, Việt Nam.
 
@@ -39,7 +42,16 @@
 2. **Lắp đặt & kích hoạt hệ thống:** Kỹ thuật viên ADELA bàn giao phần cứng, kết nối VietQR và cấp tài khoản Dashboard quản trị trong 7–14 ngày.
 3. **Nhập hàng & thu doanh thu 24/7:** Đối tác tự chủ hàng hóa, định giá bán và nhận đối soát doanh thu minh bạch; hưởng 100% lợi nhuận bán hàng.
 
-## 6. Máy bán hàng tự động mini giá bao nhiêu? Bảng giá thuê hay mua 2026 (21/12/2026)
+## 6. Thủ tục xin đặt máy bán hàng tự động tại chung cư 2026 (25/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/thu-tuc-xin-dat-may-ban-hang-tu-dong-tai-chung-cu
+- Bộ hồ sơ 5 phần gửi Ban quản lý (BQL) và Ban quản trị (BQT): đề xuất hợp tác kèm ảnh phối cảnh, giấy phép kinh doanh/hộ kinh doanh, thông số kích thước và công suất điện, cam kết PCCC/vệ sinh, dự thảo hợp đồng thuê chỗ.
+- Tự đàm phán đặt máy nguyên cây mất 4–8 tuần, phí sảnh 1,5–4 triệu/tháng + điện 450k–900k/tháng + cọc 2–3 tháng. Ghép ô ADELA Mini Vending bỏ qua khâu xin phép BQL trên 100+ tòa nhà đã ký sẵn, cố định 200.000đ/ô/tháng trọn gói và mở bán sau 7–14 ngày.
+
+## 6b. Kinh doanh máy bán hàng tự động có lãi không? Phân tích hoàn vốn 2026 (22/12/2026)
+- Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/kinh-doanh-may-ban-hang-tu-dong-co-lai-khong-hoan-von
+- Với giá TB 45.000đ, biên gộp 40% (lãi 18.000đ/sp): 1 ô ADELA (CAPEX 3,5tr, OPEX 200k/tháng) chỉ cần bán 11 sản phẩm/tháng (0,37 sp/ngày) là hòa vốn vận hành. Lãi ròng thực tế đạt 610.000đ–2.500.000đ/ô/tháng tùy điểm đặt (bệnh viện ~2,5tr, chung cư ~1,96tr, trường học/KTX ~1,84tr, văn phòng ~1,53tr).
+
+## 6c. Máy bán hàng tự động mini giá bao nhiêu? Bảng giá thuê hay mua 2026 (21/12/2026)
 - Nguồn chi tiết: https://vendingmachinelocker.adela.com.vn/may-ban-hang-tu-dong-mini-gia-bao-nhieu-thue-hay-mua
 - 4 phân khúc giá tại Việt Nam 2026: Máy nguyên cây mới 60–150 triệu (phí 2,5–5,5tr/tháng, hoàn vốn 18–36 tháng); Máy cũ Nhật bãi 25–45 triệu (phí 2–4,5tr + sửa vặt); Máy mini treo tường mua đứt 18–35 triệu (phí 1,5–3tr/tháng); Thuê ô ADELA Mini Vending 3,5 triệu/ô (30 ngăn) + 200.000đ/tháng trọn gói (hoàn vốn ~1,4–5,7 tháng).
 - 3 gói ngân sách mở máy (gồm CAPEX + hàng đợt đầu): Gói 1 ô 4,5 triệu (lãi TB ~1,42tr/tháng), Gói 2 ô 9 triệu (lãi TB ~2,84tr/tháng), Gói 5 ô 22,5 triệu (lãi TB ~7,10tr/tháng). Liên kết hệ sinh thái: adela.com.vn, quangcao.adela.com.vn, xsmartlocker.adela.com.vn.

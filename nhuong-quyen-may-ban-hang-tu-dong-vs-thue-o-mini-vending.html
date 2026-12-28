@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -145,7 +164,7 @@
       <p>Khi gạt bỏ các con số quảng cáo và nhìn thẳng vào hợp đồng vận hành thực tế tại Việt Nam năm 2026, sự chênh lệch giữa hai mô hình hiện ra rõ rệt ở cả chi phí khởi điểm, quyền kiểm soát nguồn hàng lẫn tốc độ triển khai.</p>
 
       <figure class="fig-card">
-        <img src="/img-nhuong-quyen-100tr-vs-thue-o.webp" alt="Infographic so sánh 1 máy nhượng quyền 100 triệu và 10 ô ADELA Mini Vending 35 triệu rải trên 5 tòa nhà" width="1280" height="720" loading="lazy" />
+        <img src="/img-nhuong-quyen-100tr-vs-thue-o.webp" alt="Infographic so sánh 1 máy nhượng quyền 100 triệu và 10 ô ADELA Mini Vending 35 triệu rải trên 5 tòa nhà" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Với 35 triệu CAPEX, đối tác rải được 10 ô tại 4–5 chung cư trên mạng lưới ADELA thay vì khóa chết 100 triệu vào một điểm duy nhất.</figcaption>
       </figure>
 
@@ -173,7 +192,7 @@
       <p>Nguyên tắc đầu tiên của nhà đầu tư tỉnh táo là đo đường lui trước khi mơ tới đỉnh lãi. Giả sử bạn đang nắm đúng 100 triệu đồng tiền mặt và muốn thử sức với bán lẻ tự động. Nếu ký một gói nhượng quyền nguyên cây, gần như toàn bộ 100 triệu bị khóa cứng vào một sảnh tòa nhà duy nhất; chỉ cần chọn nhầm khu vực hoặc bị Ban quản lý điều chỉnh phí thuê, bạn lập tức đối mặt rủi ro mất trắng 40 đến 60 triệu khi thanh lý máy cũ trong năm đầu.</p>
 
       <figure class="fig-card">
-        <img src="/img-nhuong-quyen-stress-test.webp" alt="Biểu đồ Stress Test ngân sách 100 triệu so sánh rủi ro thanh lý 50 triệu và giữ lại 65 triệu dự phòng khi rải 10 ô ADELA" width="1280" height="720" loading="lazy" />
+        <img src="/img-nhuong-quyen-stress-test.webp" alt="Biểu đồ Stress Test ngân sách 100 triệu so sánh rủi ro thanh lý 50 triệu và giữ lại 65 triệu dự phòng khi rải 10 ô ADELA" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Rải 10 ô Mini Vending (35 triệu CAPEX) giúp giữ lại tới 65 triệu dự phòng, tách hoàn toàn rủi ro tập trung một điểm.</figcaption>
       </figure>
 

@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -145,7 +164,7 @@
       <p>Một chiếc máy bán hàng độc lập đặt tại sảnh văn phòng hay bệnh viện thường phải gánh cùng lúc tiền thuê chỗ 2–4,5 triệu/tháng, tiền điện chạy block nén lạnh 24/7 kèm SIM 4G gần 1 triệu, cộng thêm chi phí sửa lỗi kẹt lò xo, kẹt đầu đọc tiền mặt và ba bốn chuyến xe chạy đi kiểm hàng mỗi tuần vì không biết ngăn nào đã hết. Cộng gộp lại, định phí dễ dàng chạm 3 đến 6,2 triệu đồng mỗi điểm trước khi bán nổi chai nước đầu tiên.</p>
 
       <figure class="fig-card">
-        <img src="/img-benh-vien-ktx-van-phong-opex.webp" alt="Infographic bóc tách 4 khoản OPEX ẩn của máy độc lập 3 đến 6,2 triệu so với phí cố định 200.000đ/ô của ADELA Mini Vending" width="1280" height="720" loading="lazy" />
+        <img src="/img-benh-vien-ktx-van-phong-opex.webp" alt="Infographic bóc tách 4 khoản OPEX ẩn của máy độc lập 3 đến 6,2 triệu so với phí cố định 200.000đ/ô của ADELA Mini Vending" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Dùng chung hạ tầng điện, mạng và mặt bằng Smart Locker đưa tổng OPEX từ 3–6,2 triệu xuống mức cố định 200.000đ/ô/tháng.</figcaption>
       </figure>
 
@@ -155,7 +174,7 @@
       <p>Mỗi loại tòa nhà mang một nhịp sinh học hoàn toàn khác nhau. Tòa nhà văn phòng hạng A/B có giá trị giỏ hàng cao nhất (trung bình 55.000 đồng) nhưng chủ yếu bán từ Thứ Hai đến Thứ Sáu trong hai khung giờ 8h30–10h30 và 14h30–17h00. Ngược lại, bệnh viện, ký túc xá và chung cư lại bứt phá mạnh từ 18h30 đến tận 2–6 giờ sáng và đặc biệt đông vào hai ngày cuối tuần.</p>
 
       <figure class="fig-card">
-        <img src="/img-benh-vien-ktx-khung-gio-vang.webp" alt="Bản đồ khung giờ vàng 24 giờ và lãi ròng dự kiến tại bệnh viện, ký túc xá, văn phòng và chung cư năm 2026" width="1280" height="720" loading="lazy" />
+        <img src="/img-benh-vien-ktx-khung-gio-vang.webp" alt="Bản đồ khung giờ vàng 24 giờ và lãi ròng dự kiến tại bệnh viện, ký túc xá, văn phòng và chung cư năm 2026" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Phối hợp 1 ô văn phòng (giờ hành chính T2–T6) cùng 2 ô bệnh viện/KTX/chung cư (đêm &amp; cuối tuần) giúp dòng tiền VietQR đều đặn suốt tuần.</figcaption>
       </figure>
 

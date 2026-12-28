@@ -36,16 +36,30 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="preload" as="image" href="adela-vending-sanh-chung-cu.webp" fetchpriority="high" />
 
   <!-- Google Analytics 4 (ADELA Mini Vending · Account 210760163 · Property 568463615) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -1267,7 +1281,7 @@
 
         <div class="bento-grid">
           <figure class="bento-card">
-            <img src="/adela-vending-quet-qr-247.webp" alt="Khách hàng quét mã QR nhận sản phẩm từ tủ ADELA Mini Vending buổi tối" width="1080" height="810" loading="lazy" />
+            <img src="/adela-vending-quet-qr-247.webp" alt="Khách hàng quét mã QR nhận sản phẩm từ tủ ADELA Mini Vending buổi tối" width="1080" height="810" loading="lazy" decoding="async" />
             <figcaption class="bento-overlay">
               <div>
                 <h3>Quét QR 15 giây.</h3>
@@ -1278,7 +1292,7 @@
           </figure>
 
           <figure class="bento-card">
-            <img src="/adela-vending-sanh-van-phong.webp" alt="Tủ ADELA Mini Vending lắp đặt tại sảnh thang máy tòa nhà văn phòng hạng A" width="1080" height="810" loading="lazy" />
+            <img src="/adela-vending-sanh-van-phong.webp" alt="Tủ ADELA Mini Vending lắp đặt tại sảnh thang máy tòa nhà văn phòng hạng A" width="1080" height="810" loading="lazy" decoding="async" />
             <figcaption class="bento-overlay">
               <div>
                 <h3>Sảnh văn phòng hạng A.</h3>
@@ -1289,7 +1303,7 @@
           </figure>
 
           <figure class="bento-card wide">
-            <img src="/adela-vending-chi-tiet-ngan-tu.webp" alt="Cận cảnh ngăn tủ ADELA Mini Vending mở đèn LED chứa đồ uống và nhu yếu phẩm" width="1440" height="810" loading="lazy" />
+            <img src="/adela-vending-chi-tiet-ngan-tu.webp" alt="Cận cảnh ngăn tủ ADELA Mini Vending mở đèn LED chứa đồ uống và nhu yếu phẩm" width="1440" height="810" loading="lazy" decoding="async" />
             <figcaption class="bento-overlay">
               <div>
                 <h3>Mở rộng ghép module linh hoạt.</h3>
@@ -1366,7 +1380,7 @@
 
         <div class="hw-stage">
           <div class="hw-visual">
-            <img id="hwImg" src="/adela-mini-vending-main.webp" alt="Bản thiết kế tủ chính ADELA Mini Vending 26 ngăn có màn hình cảm ứng" width="578" height="960" loading="lazy" />
+            <img id="hwImg" src="/adela-mini-vending-main.webp" alt="Bản thiết kế tủ chính ADELA Mini Vending 26 ngăn có màn hình cảm ứng" width="578" height="960" loading="lazy" decoding="async" />
           </div>
 
           <div>
@@ -1671,7 +1685,7 @@
     <div class="wrap">
       <div class="foot-grid">
         <a href="#top" class="brand" aria-label="ADELA">
-          <img src="/adela-logo.webp" alt="Logo ADELA" width="94" height="22" loading="lazy" />
+          <img src="/adela-logo.webp" alt="Logo ADELA" width="94" height="22" loading="lazy" decoding="async" />
           <span class="brand-sep" aria-hidden="true"></span>
           <span class="brand-tag">Mini Vending</span>
         </a>

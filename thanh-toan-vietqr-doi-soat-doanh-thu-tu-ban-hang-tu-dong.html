@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -145,7 +164,7 @@
       <p>Rất nhiều người mới tìm hiểu thường e ngại tình trạng kẻ gian dán đè mã QR tĩnh hoặc dùng ảnh chụp màn hình chuyển khoản chỉnh sửa để lấy hàng khi không có nhân viên đứng trông. Trên hệ thống ADELA Mini Vending, kịch bản đó hoàn toàn không có đất sống vì màn hình cảm ứng không hiển thị ảnh QR tĩnh cố định.</p>
 
       <figure class="fig-card">
-        <img src="/img-vietqr-doi-soat-luong-15-giay.webp" alt="Sơ đồ 4 bước quy trình thanh toán VietQR động 15 giây xác thực webhook ngân hàng trên tủ ADELA Mini Vending" width="1280" height="720" loading="lazy" />
+        <img src="/img-vietqr-doi-soat-luong-15-giay.webp" alt="Sơ đồ 4 bước quy trình thanh toán VietQR động 15 giây xác thực webhook ngân hàng trên tủ ADELA Mini Vending" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Cơ chế sinh mã VietQR động theo từng phiên và chỉ bật khóa từ khi nhận webhook báo có thật từ ngân hàng.</figcaption>
       </figure>
 
@@ -155,7 +174,7 @@
       <p>Nhìn vào bảng tổng kết cuối tháng, máy dùng tiền mặt luôn gánh ba khoản rò rỉ âm thầm: mất đơn giờ cao điểm kèm 300.000–700.000đ/tháng bảo trì đầu đọc tiền nhăn; độ lệch 3–6% doanh thu do đếm tay và kẹt lò xo; cộng thêm chi phí chạy xe kiểm tiền và tồn kho mù mờ hàng tuần.</p>
 
       <figure class="fig-card">
-        <img src="/img-vietqr-cat-that-thoat-tien-le.webp" alt="Infographic so sánh 4 điểm rò rỉ doanh thu giữa máy tiền mặt truyền thống và tủ ADELA Mini Vending dùng VietQR 100%" width="1280" height="720" loading="lazy" />
+        <img src="/img-vietqr-cat-that-thoat-tien-le.webp" alt="Infographic so sánh 4 điểm rò rỉ doanh thu giữa máy tiền mặt truyền thống và tủ ADELA Mini Vending dùng VietQR 100%" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Loại bỏ khay tiền mặt và lò xo cơ khí giúp cắt sạch chi phí bảo trì đầu đọc và khớp 100% nhật ký ngân hàng.</figcaption>
       </figure>
 

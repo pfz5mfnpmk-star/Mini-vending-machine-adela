@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -145,7 +164,7 @@
       <p>Để tránh mua rẻ nhưng tốn đắt lúc vận hành, hãy đặt cả bốn lựa chọn lên cùng một mặt phẳng gồm giá mua ban đầu, phí duy trì hàng tháng và tốc độ hoàn vốn thực tế tại Hà Nội và TP.HCM.</p>
 
       <figure class="fig-card">
-        <img src="/img-bang-gia-may-ban-hang-tu-dong-mini-2026.webp" alt="Bảng giá máy bán hàng tự động mini năm 2027 so sánh 4 phân khúc từ 3,5 triệu đến 150 triệu đồng" width="1280" height="720" loading="lazy" />
+        <img src="/img-bang-gia-may-ban-hang-tu-dong-mini-2026.webp" alt="Bảng giá máy bán hàng tự động mini năm 2027 so sánh 4 phân khúc từ 3,5 triệu đến 150 triệu đồng" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Chênh lệch tổng chi phí đầu tư và định phí hàng tháng giữa 3 dòng máy mua đứt và mô hình thuê ô ADELA Mini Vending.</figcaption>
       </figure>
 
@@ -175,7 +194,7 @@
       <p>Nếu chọn hướng thuê ô tích hợp ADELA Mini Vending thay vì dồn một cục tiền lớn vào một điểm đặt duy nhất (xem thêm <a class="inlink" href="/nhuong-quyen-may-ban-hang-tu-dong-vs-thue-o-mini-vending">so sánh nhượng quyền 100 triệu và thuê ô 3,5 triệu</a>), ngân sách khởi điểm được chia gọn thành ba bậc rất dễ tiếp cận:</p>
 
       <figure class="fig-card">
-        <img src="/img-mo-may-ban-hang-can-bao-nhieu-von.webp" alt="Infographic 3 gói ngân sách mở máy bán hàng tự động năm 2026 từ 4,5 triệu, 9 triệu đến 22,5 triệu đồng" width="1280" height="720" loading="lazy" />
+        <img src="/img-mo-may-ban-hang-can-bao-nhieu-von.webp" alt="Infographic 3 gói ngân sách mở máy bán hàng tự động năm 2026 từ 4,5 triệu, 9 triệu đến 22,5 triệu đồng" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Ba mức vốn khởi động đã bao gồm cả CAPEX phần cứng lẫn tiền hàng đợt đầu, khóa cứng định phí 200.000đ/ô/tháng.</figcaption>
       </figure>
 

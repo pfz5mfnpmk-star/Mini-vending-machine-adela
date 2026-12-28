@@ -419,11 +419,11 @@
       margin-bottom: 14px;
     }
     .hero-pro h1 {
-      font-size: clamp(36px, 6vw, 72px);
+      font-size: clamp(32px, 5.2vw, 64px);
       font-weight: 800;
-      line-height: 1.05;
-      letter-spacing: -0.04em;
-      max-width: 880px;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      max-width: 960px;
       margin: 0 auto 18px;
       background: linear-gradient(180deg, #ffffff 30%, #a8b3c2 100%);
       -webkit-background-clip: text;
@@ -1211,8 +1211,8 @@
     <!-- BAND 1: CENTERED APPLE PRO KEYNOTE HERO -->
     <section class="hero-pro">
       <div class="wrap">
-        <div class="hero-kicker">ADELA MINI VENDING</div>
-        <h1>Bán lẻ tự động 24/7.<br /><span>Vốn từ 3,5 triệu/ô.</span></h1>
+        <div class="hero-kicker">Bán lẻ tự động 24/7 · ADELA Mini Vending</div>
+        <h1>Máy bán hàng tự động mini<br /><span>Vốn từ 3,5 triệu/ô.</span></h1>
         <p class="hero-sub">
           Module bán hàng 30 slots gắn sẵn trên tủ Smart Locker ADELA tại 100+ tòa nhà Hà Nội &amp; TP.HCM. Không tìm mặt bằng. Không thuê nhân viên.
         </p>
@@ -1493,6 +1493,10 @@
               <button type="button" class="btn-pro" id="applyRoiBtn" style="width:100%;">
                 Nhận tư vấn đúng phương án đầu tư này →
               </button>
+              <button type="button" class="btn-pro-outline" id="copyRoiBtn" style="width:100%;margin-top:10px;font-size:14px;padding:11px 16px;">
+                Sao chép tóm tắt gửi đối tác / BQL
+              </button>
+              <div id="copyRoiStatus" role="status" aria-live="polite" style="font-size:12px;color:var(--teal-bright);text-align:center;min-height:16px;margin-top:6px;"></div>
             </div>
           </div>
 
@@ -1950,6 +1954,59 @@
               slots: calc.slots,
               est_net_monthly: Math.round(calc.net)
             });
+          }
+        });
+      }
+
+      const copyRoiBtn = document.getElementById('copyRoiBtn');
+      const copyRoiStatus = document.getElementById('copyRoiStatus');
+      if (copyRoiBtn) {
+        copyRoiBtn.addEventListener('click', async () => {
+          const text = [
+            `[ADELA Mini Vending] Tóm tắt ước tính hoàn vốn`,
+            `- Điểm đặt: ${calc.locLabel}`,
+            `- Quy mô: ${calc.slots} ô (CAPEX tham khảo: ${fmt(calc.capex)})`,
+            `- Giả định: ${String(calc.spd).replace('.', ',')} sp/ô/ngày · Giá TB ${calc.price.toLocaleString('vi-VN')} đ · Biên ${calc.margin}%`,
+            `- Doanh thu/tháng: ${fmt(calc.rev)}`,
+            `- Phí thuê ô cố định: ${fmt(calc.rent)}/tháng`,
+            `- Lợi nhuận ròng dự kiến: ${fmt(calc.net)}/tháng (${calc.pbLabel})`,
+            `(Ước tính tham khảo theo bảng giá niêm yết trên vendingmachinelocker.adela.com.vn)`,
+            `Tính lại tại: https://vendingmachinelocker.adela.com.vn/#tinh-roi`,
+            `Hotline tư vấn/BQL: 0385 055 578`
+          ].join('\n');
+
+          let ok = false;
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(text);
+              ok = true;
+            }
+          } catch {}
+          if (!ok) {
+            try {
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              ok = document.execCommand('copy');
+              document.body.removeChild(ta);
+            } catch {}
+          }
+          if (typeof gtag === 'function') {
+            gtag('event', 'copy_roi_summary', {
+              event_category: 'roi_calculator',
+              location_type: calc.loc,
+              slots: calc.slots,
+              success: ok
+            });
+          }
+          if (copyRoiStatus) {
+            copyRoiStatus.textContent = ok
+              ? 'Đã sao chép! Dán trực tiếp vào Zalo hoặc Email.'
+              : 'Chưa tự sao chép được, vui lòng gửi form bên dưới.';
+            setTimeout(() => { copyRoiStatus.textContent = ''; }, 3800);
           }
         });
       }

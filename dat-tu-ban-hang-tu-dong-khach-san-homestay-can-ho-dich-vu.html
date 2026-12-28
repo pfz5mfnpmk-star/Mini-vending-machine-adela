@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -145,7 +164,7 @@
       <p>Khi đặt hai mô hình lên cùng một bảng cân đối, nghịch lý của minibar rời lộ rõ ngay lập tức. Để bày hàng cho 40 phòng, chủ cơ sở phải đọng ít nhất 12 đến 20 triệu đồng vốn tồn kho rải rác, chịu tiền điện cho hàng chục tủ lạnh mini hoạt động suốt tháng và tốn thêm công kiểm kê mỗi lượt trả phòng. Với mô hình homestay tự check-in không có lễ tân trực đêm, việc thu tiền minibar gần như bất khả thi.</p>
 
       <figure class="fig-card">
-        <img src="/img-khach-san-homestay-thay-minibar.webp" alt="Infographic so sánh minibar truyền thống 40 phòng và cụm 2 ô ADELA Mini Vending 60 ngăn tại sảnh khách sạn, homestay" width="1280" height="720" loading="lazy" />
+        <img src="/img-khach-san-homestay-thay-minibar.webp" alt="Infographic so sánh minibar truyền thống 40 phòng và cụm 2 ô ADELA Mini Vending 60 ngăn tại sảnh khách sạn, homestay" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Gom 60 ngăn về sảnh thang máy giúp giảm 80% vốn hàng đọng, bỏ khâu kiểm phòng check-out và mở khóa bán hàng kín đáo 24/7.</figcaption>
       </figure>
 
@@ -155,7 +174,7 @@
       <p>Lợi thế lớn nhất của khách sạn, homestay và CHDV so với chung cư thông thường nằm ở mức sẵn sàng chi trả của khách lưu trú. Khi đi công tác hoặc du lịch xa nhà, khách thường quên mang đồ cá nhân, hỏng cáp sạc điện thoại vào tối muộn hoặc muốn mua sản phẩm chăm sóc riêng tư mà ngại hỏi trực tiếp quầy lễ tân. Khóa từ từng ngăn kín đáo giải quyết trọn tâm lý ngại ngùng đó, giúp biên gộp dễ dàng đạt 45–55%.</p>
 
       <figure class="fig-card">
-        <img src="/img-khach-san-homestay-top-sku-bien-50.webp" alt="Biểu đồ 4 nhóm sản phẩm đạt biên lợi nhuận 35 đến 55 phần trăm tại khách sạn, homestay và căn hộ dịch vụ năm 2026" width="1280" height="720" loading="lazy" />
+        <img src="/img-khach-san-homestay-top-sku-bien-50.webp" alt="Biểu đồ 4 nhóm sản phẩm đạt biên lợi nhuận 35 đến 55 phần trăm tại khách sạn, homestay và căn hộ dịch vụ năm 2026" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Cơ cấu 4 nhóm SKU lưu trú có AOV 55.000–85.000đ, cao hơn 30–50% so với mặt bằng chung cư thông thường.</figcaption>
       </figure>
 

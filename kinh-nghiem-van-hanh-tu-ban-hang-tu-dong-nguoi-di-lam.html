@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -150,7 +169,7 @@
       <p>Bước sang tháng hai, mọi mã hàng bán dưới 2 lượt/tuần bị rút gọn khỏi kệ để nhường ngăn cho <a class="inlink" href="/kinh-nghiem-chon-mat-hang-may-ban-hang-tu-dong">top 4 nhóm hàng biên 40–55%</a>. Quan trọng hơn là chia nhịp bán theo ngày: ô tại sảnh văn phòng đẩy mạnh đồ ăn vặt healthy, cà phê lon và phụ kiện sạc từ Thứ 2 đến Thứ 6, còn hai ô chung cư tăng tốc buổi tối và cuối tuần (tham khảo <a class="inlink" href="/dat-may-ban-hang-tu-dong-tai-benh-vien-ky-tuc-xa-van-phong">tối ưu OPEX theo loại tòa nhà</a>). Nhờ thay 30% SKU chậm, giá trị đơn trung bình tăng từ 42.000đ lên 46.000đ, kéo lãi ròng tháng 2 lên 4,62 triệu đồng.</p>
 
       <figure class="fig-card">
-        <img src="/img-90-ngay-nguoi-di-lam-pnl.webp" alt="Biểu đồ tăng trưởng lãi ròng 90 ngày cụm 3 ô ADELA Mini Vending từ 2,27 triệu lên 5,40 triệu mỗi tháng" width="1280" height="720" loading="lazy" />
+        <img src="/img-90-ngay-nguoi-di-lam-pnl.webp" alt="Biểu đồ tăng trưởng lãi ròng 90 ngày cụm 3 ô ADELA Mini Vending từ 2,27 triệu lên 5,40 triệu mỗi tháng" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Đường tăng trưởng lãi ròng 3 tháng sau khi lọc SKU theo dữ liệu Dashboard — lũy kế đạt 12,29 triệu, thu hồi trọn 10,5 triệu CAPEX.</figcaption>
       </figure>
 
@@ -180,7 +199,7 @@
       <p><em>*Ước tính theo mặt bằng giá chung cư/văn phòng HN &amp; TP.HCM 2026. Đối chiếu thêm tại <a class="inlink" href="/dataset">Kho dữ liệu mở Unit Economics 2026</a>.</em></p>
 
       <figure class="fig-card">
-        <img src="/img-90-ngay-quy-trinh-40-phut.webp" alt="Sơ đồ quy trình vận hành 40 phút sáng Chủ Nhật quản lý cụm 3 ô ADELA Mini Vending cho người đi làm" width="1280" height="720" loading="lazy" />
+        <img src="/img-90-ngay-quy-trinh-40-phut.webp" alt="Sơ đồ quy trình vận hành 40 phút sáng Chủ Nhật quản lý cụm 3 ô ADELA Mini Vending cho người đi làm" width="1280" height="720" loading="lazy" decoding="async" />
         <figcaption>Nhịp vận hành 4 bước tối Thứ Bảy đến sáng Chủ Nhật giúp quản lý 90 ngăn bán hàng mà không ảnh hưởng giờ làm hành chính.</figcaption>
       </figure>
 

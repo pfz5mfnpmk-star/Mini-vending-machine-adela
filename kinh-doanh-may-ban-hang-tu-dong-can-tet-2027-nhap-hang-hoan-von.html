@@ -26,10 +26,29 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" /></noscript>
   <link rel="stylesheet" href="/article.css" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5HMSYRPSJP');</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5HMSYRPSJP');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if(loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5HMSYRPSJP';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(e){
+        window.addEventListener(e, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -143,7 +162,7 @@
       <p>Cuối tháng 12 đến sát 28 tháng Chạp, văn phòng tăng ca, chung cư đông khách, còn bệnh viện bán xuyên kỳ nghỉ.</p>
 
       <figure class="fig-card">
-        <img src="/adela-vending-sanh-van-phong.webp" alt="Tủ bán hàng tự động ADELA Mini Vending đặt tại sảnh văn phòng hạng A dịp cuối năm" width="1440" height="810" loading="lazy" />
+        <img src="/adela-vending-sanh-van-phong.webp" alt="Tủ bán hàng tự động ADELA Mini Vending đặt tại sảnh văn phòng hạng A dịp cuối năm" width="1440" height="810" loading="lazy" decoding="async" />
         <figcaption>Sảnh văn phòng hạng A tạo lưu lượng mua đều giờ trưa và tối muộn trước tuần nghỉ Tết Đinh Mùi 2027.</figcaption>
       </figure>
 
@@ -216,7 +235,7 @@
       <p>Tự kiểm tra số liệu trên <a class="inlink" href="/#tinh-roi">máy tính ROI ADELA</a>, đối chiếu thêm bài <a class="inlink" href="/kinh-doanh-may-ban-hang-tu-dong-co-lai-khong-hoan-von">có lãi không 2026</a> và <a class="inlink" href="/may-ban-hang-tu-dong-mini-gia-bao-nhieu-thue-hay-mua">bảng giá thuê hay mua</a>.</p>
 
       <figure class="fig-card">
-        <img src="/adela-vending-quet-qr-247.webp" alt="Khách hàng quét mã VietQR nhận hàng tự động 24/7 tại tủ ADELA Mini Vending" width="1440" height="810" loading="lazy" />
+        <img src="/adela-vending-quet-qr-247.webp" alt="Khách hàng quét mã VietQR nhận hàng tự động 24/7 tại tủ ADELA Mini Vending" width="1440" height="810" loading="lazy" decoding="async" />
         <figcaption>Thanh toán VietQR động tự xác thực 15 giây giúp bán xuyên kỳ nghỉ Tết mà không phát sinh rủi ro tiền mặt.</figcaption>
       </figure>
 

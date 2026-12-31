@@ -288,4 +288,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://vendingmachinelocker.adela.com.vn/y-tuong-kinh-doanh-von-it-duoi-50-trieu-2027-roi-mini-vending</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-kinh-doanh-von-duoi-50-trieu-2027-discover.webp</image:loc>
+      <image:title>Cụm máy bán hàng tự động mini kết hợp tủ thông minh ADELA cho kế hoạch kinh doanh vốn dưới 50 triệu năm 2027</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vendingmachinelocker.adela.com.vn/img-van-hanh-vietqr-thu-nhap-thu-dong-2027.webp</image:loc>
+      <image:title>Thanh toán VietQR 15 giây vận hành thu nhập bán thụ động 24/7 trên tủ ADELA Mini Vending</image:title>
+    </image:image>
+  </url>
 </urlset>
